@@ -1,0 +1,122 @@
+/* Reset some defaults */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* Basic body styles */
+body {
+  font-family: Arial, sans-serif; /* Simple font */
+  background-color: #f0f8ff; /* Light blue background */
+  color: #333; /* Dark text */
+  height: 100vh; /* Use viewport height */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* Prevent scroll */
+}
+
+/* Navbar styles - using flexbox */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #fff; /* White background */
+  border-bottom: 1px solid #ddd; /* Light border */
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px; /* Space between links */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+}
+
+.nav-links a:hover {
+  color: #007bff; /* Blue on hover */
+}
+
+.user-profile {
+  background-color: #e9ecef; /* Light gray */
+  padding: 10px 15px;
+  border-radius: 20px;
+  color: #007bff;
+}
+
+/* Hero section - grid layout */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two columns */
+  gap: 40px;
+  padding: 40px;
+  flex: 1; /* Take remaining space */
+  align-items: center;
+}
+
+h1 {
+  font-size: 48px; /* Big heading */
+  margin-bottom: 20px;
+}
+
+h1 span {
+  color: #007bff;
+}
+
+.description {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 15px 30px;
+  background-color: #007bff;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.hero-button:hover {
+  background-color: #0056b3; /* Darker blue */
+}
+
+.hero-visual {
+  /* Right side image */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr; /* Stack on mobile */
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 36px; /* Smaller on mobile */
+  }
+
+  .nav-links {
+    display: none; /* Hide nav on mobile for simplicity */
+  }
+}
